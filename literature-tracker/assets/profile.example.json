@@ -1,5 +1,5 @@
 {
-  "profile_version": "1.9",
+  "profile_version": "1.10",
   "discipline": "教育研究（配置示例）",
   "reader_goal": "持续追踪教学干预与学习效果的实证研究",
   "cadence": {
@@ -10,7 +10,8 @@
   "search": {
     "first_run_days": 30,
     "index_backfill_days": 30,
-    "recency_policy": "按领域和可核验事件判断。周刊不硬卡七天。",
+    "eligibility_window_days": 30,
+    "recency_policy": "按期次日期和项目时区计算入刊窗口。补刊沿用原期次日。展示须有窗口内已发生、可核验的事件，每期复评仍在窗口内的既有候选。",
     "directions": [
       {
         "id": "intervention",
